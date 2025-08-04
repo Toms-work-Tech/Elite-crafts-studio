@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EliteCrafts Studio | Premium Visual Engineering</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <style>
+        .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
+    </style>
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+    <header id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">Elite<span>Crafts</span></a>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                
+                <div class="hamburger" id="hamburger">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home">
+        <video autoplay muted loop>
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-tree-with-yellow-flowers-1173-large.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        
+        <div class="hero-content">
+            <h1>We Create <span>Visual Masterpieces</span></h1>
+            <p>Professional videography, photography and event coverage with cutting-edge technology</p>
+            <div class="hero-btns">
+                <a href="#contact" class="btn btn-primary">Book a Session</a>
+                <a href="#portfolio" class="btn btn-outline">View Portfolio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section class="section" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            
+            <div class="services-grid">
+                    <div class="service-img service-img-1"></div>
+                <div class="service-card">
+                    <div class="service-img service-img-1"></div>
+                    <div class="service-content">
+                        <h3>Videography</h3>
+                        <p>4K cinematic storytelling for weddings, corporate events, and commercials with professional equipment.</p>
+                        <a href="#" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                
+                    <div class="service-img service-img-2"></div>
+                <div class="service-card">
+                    <div class="service-img service-img-2"></div>
+                    <div class="service-content">
+                        <h3>Photography</h3>
+                        <p>High-resolution photography for all occasions with professional lighting and composition.</p>
+                        <a href="#" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                
+                    <div class="service-img service-img-3"></div>
+                <div class="service-card">
+                    <div class="service-img service-img-3"></div>
+                    <div class="service-content">
+                        <h3>Event Coverage</h3>
+                        <p>Live broadcasting and multi-camera setups for concerts, conferences and special events.</p>
+                        <a href="#" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                
+                    <div class="service-img service-img-4"></div>
+                <div class="service-card">
+                    <div class="service-img service-img-4"></div>
+                    <div class="service-content">
+                        <h3>Event Planning</h3>
+                        <p>Complete event management from concept to execution with our expert team.</p>
+                        <a href="#" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                
+                    <div class="service-img service-img-5"></div>
+                <div class="service-card">
+                    <div class="service-img service-img-5"></div>
+                    <div class="service-content">
+                        <h3>Website Design</h3>
+                        <p>Custom websites that showcase your brand with modern design and functionality.</p>
+                        <a href="#" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                
+                    <div class="service-img service-img-6"></div>
+                <div class="service-card">
+                    <div class="service-img service-img-6"></div>
+                    <div class="service-content">
+                        <h3>Sound Systems</h3>
+                        <p>Professional audio equipment rental for events of all sizes with expert setup.</p>
+                        <a href="#" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PORTFOLIO SECTION ===== -->
+    <section class="section" id="portfolio">
+        <div class="container">
+            <h2 class="section-title">Our Portfolio</h2>
+                <button type="button" class="filter-btn active" data-filter="all">All</button>
+                <button type="button" class="filter-btn" data-filter="weddings">Weddings</button>
+                <button type="button" class="filter-btn" data-filter="corporate">Corporate</button>
+                <button type="button" class="filter-btn" data-filter="events">Events</button>
+                <button type="button" class="filter-btn" data-filter="corporate">Corporate</button>
+                <button type="button" class="filter-btn" data-filter="events">Events</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <!-- Portfolio Item 1 -->
+                <div class="portfolio-item" data-category="weddings">
+                    <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Wedding Photography" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Wedding Photography</h3>
+                        <a href="#" class="btn btn-outline">View Project</a>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 2 -->
+                <div class="portfolio-item" data-category="corporate">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Corporate Event" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Corporate Event</h3>
+                        <a href="#" class="btn btn-outline">View Project</a>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 3 -->
+                <div class="portfolio-item" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Music Festival" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Music Festival</h3>
+                        <a href="#" class="btn btn-outline">View Project</a>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 4 -->
+                <div class="portfolio-item" data-category="weddings">
+                    <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Wedding Video" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Wedding Video</h3>
+                        <a href="#" class="btn btn-outline">View Project</a>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 5 -->
+                <div class="portfolio-item" data-category="corporate">
+                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Product Launch" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Product Launch</h3>
+                        <a href="#" class="btn btn-outline">View Project</a>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 6 -->
+                <div class="portfolio-item" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Charity Gala" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Charity Gala</h3>
+                        <a href="#" class="btn btn-outline">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Our Team">
+                </div>
+                
+                <div class="about-text">
+                    <h2>Engineering Visual Excellence</h2>
+                    <p>EliteCrafts Studio was founded in 2020 with a mission to combine technical precision with creative storytelling. Our team of engineers and artists work together to create visual content that stands out.</p>
+                    <p>We believe in using cutting-edge technology to capture moments in ways that traditional methods can't. From 8K drone cinematography to AI-powered color grading, we're constantly pushing boundaries.</p>
+                    
+                    <div class="skills">
+                        <div class="skill-item">
+                            <div class="skill-name">
+                                <span>Videography</span>
+                                <span>95%</span>
+                                <div class="skill-progress skill-progress-95"></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress skill-progress-95"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-name">
+                                <span>Photography</span>
+                                <span>90%</span>
+                                <div class="skill-progress skill-progress-90"></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress skill-progress-90"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-name">
+                                <span>Event Production</span>
+                                <span>85%</span>
+                                <div class="skill-progress skill-progress-85"></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress skill-progress-85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <h2 class="section-title meet-team-title">Meet The Team</h2>
+            <!-- Team Section -->
+            <h2 class="section-title meet-team-title">Meet The Team</h2>
+            
+            <div class="team-grid">
+                <!-- Team Member 1 -->
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Mike Kitonyi" class="team-img">
+                    <div class="team-info">
+                        <h3>Mike Kitonyi</h3>
+                            <a href="#" title="Twitter" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" title="Instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" title="Instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Team Member 2 -->
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Tomlyne Tech" class="team-img">
+                    <div class="team-info">
+                        <h3>Tomlyne Tech</h3>
+                            <a href="#" title="Twitter" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="#" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="#" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Team Member 3 -->
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Sarah Johnson" class="team-img">
+                    <div class="team-info">
+                        <h3>Sarah Johnson</h3>
+                            <a href="#" title="Instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" title="Facebook" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                            <a href="#" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" title="Facebook" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                            <a href="#" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>123 Studio Street, Nairobi, Kenya</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+254 700 000000</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@elitecrafts.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>Monday - Friday: 9am - 6pm</p>
+                            <p>Saturday: 10am - 4pm</p>
+                        </div>
+                    <div class="social-links social-links-contact">
+                        <a href="#" title="Facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Twitter" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="YouTube" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" title="Instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="YouTube" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="service-select" class="visually-hidden">Select Service</label>
+                            <select id="service-select" name="service" required title="Select Service">
+                                <option value="">Select Service</option>
+                                <option value="videography">Videography</option>
+                                <option value="photography">Photography</option>
+                                <option value="event-coverage">Event Coverage</option>
+                                <option value="event-planning">Event Planning</option>
+                                <option value="website-design">Website Design</option>
+                                <option value="sound-system">Sound System</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>EliteCrafts Studio</h3>
+                    <p>Where technical precision meets creative vision to deliver unforgettable visual experiences.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Studio Street, Nairobi</p>
+                    <p><i class="fas fa-phone-alt"></i> +254 700 000000</p>
+                    <p><i class="fas fa-envelope"></i> info@elitecrafts.com</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 EliteCrafts Studio. All Rights Reserved. | Developed by <a href="#">Tomlyne Tech</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
